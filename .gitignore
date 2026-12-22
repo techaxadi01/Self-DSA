@@ -1,37 +1,34 @@
-# ==============================================================================
-# Gitignore for Self DSA (C, C++, and Python)
-# ==============================================================================
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# ------------------------------------------------------------------------------
-# C & C++
-# ------------------------------------------------------------------------------
-# Compiled Object and Library files
+# C / C++
 *.o
 *.obj
 *.a
 *.lib
-*.so
 *.dylib
 *.dll
-
-# Executables (Windows, Linux, macOS)
 *.exe
 *.out
 *.app
-*.bin
-
-# Debugging and symbol files
-*.dSYM/
+a.out
 *.pdb
-*.idb
 *.ilk
-*.suo
-
-# Precompiled headers
+*.dSYM/
 *.gch
 *.pch
-
-# Build output directories
 bin/
 build/
 out/
@@ -41,90 +38,29 @@ CMakeCache.txt
 cmake_install.cmake
 compile_commands.json
 
-# ------------------------------------------------------------------------------
-# Python
-# ------------------------------------------------------------------------------
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual Environments
+# Environment
 .env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
+.env.*
+!.env.example
 
-# Distribution / packaging
-dist/
-*.egg-info/
-.eggs/
+# Logs
+*.log
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Testing, coverage, and type-checking caches
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-
-# ------------------------------------------------------------------------------
-# IDEs and Code Editors
-# ------------------------------------------------------------------------------
-# Visual Studio Code
-.vscode/
-
-# JetBrains (CLion, PyCharm, IntelliJ, etc.)
-.idea/
-*.iml
-
-# Visual Studio
-.vs/
-*.VC.db
-*.opendb
-*.user
-
-# Code::Blocks, Dev-C++, Eclipse
-*.cbp
-*.depend
-*.layout
-*.project
-*.cproject
-
-# Sublime Text
-*.sublime-workspace
-*.sublime-project
-
-# ------------------------------------------------------------------------------
-# Operating System Files
-# ------------------------------------------------------------------------------
-# Windows
+# OS
 Thumbs.db
 ehthumbs.db
-Desktop.ini
+[Dd]esktop.ini
 $RECYCLE.BIN/
-
-# macOS
 .DS_Store
 .AppleDouble
 .LSOverride
 ._*
 
-# Linux
-*~
-.fuse_hidden*
-.directory
-
-# ------------------------------------------------------------------------------
-# Logs and Temporary Files
-# ------------------------------------------------------------------------------
-*.log
-*.tmp
-*.temp
+# IDE
+.vscode/
+.idea/
 *.swp
 *.swo
+*~
+*.suo
+*.user
